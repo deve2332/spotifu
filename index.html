@@ -79,7 +79,7 @@
         </nav>
     </div>
     <div class="playerControls">
-        <div class="playerControl-buttons">
+        <div class="playerControl-buttons" aria-label="Controles de reproducción">
             <button class="buttonIcon" aria-label="Anterior" title="Anterior">
                 <i class="icon-prev" aria-hidden="true"></i>
             </button>
@@ -90,16 +90,29 @@
                 <i class="icon-next" aria-hidden="true"></i>
             </button>
         </div>
+
         <div class="playerPlayback">
             <span class="playerPlayback-progressTime">1:23</span>
             <div class="playerPlayback-slider">
                 <div class="slider">
                     <div class="slider-progress">
-                        <button class="slider-button" aria-label="Controlar el progreso de de la reproducción"></button>
+                        <button class="slider-button" aria-label="Controlar el progreso de reproducción"></button>
                     </div>
                 </div>
             </div>
             <span class="playerPlayback-progressTime">2:30</span>
+        </div>
+    </div>
+    <div class="playerVolume">
+        <button class="player-control" aria-label="Silenciar" aria-describedby="volume-icon">
+            <i class="icon-volumeUp" id="volume-icon" role="presentation" aria-label="Volumen Alto"></i>
+        </button>
+        <div class="playerVolume-slider">
+            <div class="slider">
+                <div class="slider-progress">
+                    <button class="slider-button" aria-label="Controlar el volumen"></button>
+                </div>
+            </div>
         </div>
     </div>
 </body>
