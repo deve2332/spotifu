@@ -1,4 +1,18 @@
-.player {}
+@import './player-controls.css';
+@import './player-playback.css';
+@import './player-volume.css';
+@import './now-playing.css';
+
+.player {
+    display: flex;
+    padding: 1rem;
+    gap: 1.5rem;
+    box-shadow: inset 0 1px 0 var(--gray30);
+}
+
+.player>* {
+    flex: 1;
+}
 
 .player-control {
     border: none;
@@ -8,4 +22,9 @@
     font-size: 1rem;
     cursor: pointer;
     line-height: 1;
+}
+
+.player-playerVolume {
+    display: flex;
+    justify-content: flex-end;
 }
