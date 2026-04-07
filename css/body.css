@@ -1,0 +1,6 @@
+.body {
+    margin: 0;
+    font: var(--baseFont);
+    background: var(--gray50);
+    color: var(--gray10);
+}
