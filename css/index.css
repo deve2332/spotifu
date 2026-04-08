@@ -8,6 +8,7 @@
 @import './slider.css';
 @import './player.css';
 @import './playlist-list.css';
+@import './search.css';
 
 :root {
     --primary: #00B050;
