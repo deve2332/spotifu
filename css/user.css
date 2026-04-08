@@ -1,0 +1,41 @@
+.user {
+    display: flex;
+    align-items: center;
+    gap: .5rem;
+    padding-block: 0.25rem;
+    padding-inline: 0.25rem .5rem;
+    border: none;
+    border-radius: 6rem;
+    background: var(--gray30);
+}
+
+.user:hover,
+.user:focus-within {
+    background: rgba(255, 255, 255, .2);
+    transition: .3s background;
+}
+
+.user-cover {
+    inline-size: 1.875rem;
+    block-size: 1.875rem;
+    overflow: hidden;
+    border-radius: 50%;
+}
+
+.user-cover img {
+    inline-size: 100%;
+    vertical-align: middle;
+}
+
+.user-title {
+    font: var(--baseFont);
+    color: var(--white);
+    margin: 0;
+}
+
+.user i {
+    font-size: 0.5rem;
+    color: var(--white);
+    position: relative;
+    top: 1px;
+}

@@ -1,0 +1,12 @@
+@import './search.css';
+@import './navigation.css';
+@import './user.css';
+
+.header {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    padding-inline: 1.5rem;
+    padding-block: 1rem;
+    background: var(--gray50);
+}
