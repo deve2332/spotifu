@@ -1,0 +1,15 @@
+::-webkit-scrollbar {
+    inline-size: .25rem;
+    block-size: .5rem;
+}
+
+::-webkit-scrollbar-thumb {
+    background: var(--black);
+    border-radius: .5rem;
+}
+
+::-webkit-scrollbar-track:hover {
+    background: var(--gray30);
+    transition: .3s background;
+    border-radius: .5rem;
+}

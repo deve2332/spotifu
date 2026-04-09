@@ -10,6 +10,7 @@
 @import './page.css';
 @import './sticky.css';
 @import './layout.css';
+@import './scroll.css';
 
 :root {
     --primary: #00B050;
