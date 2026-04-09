@@ -8,6 +8,7 @@
 @import './slider.css';
 @import './player.css';
 @import './page.css';
+@import './sticky.css';
 
 :root {
     --primary: #00B050;
